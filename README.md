@@ -1,12 +1,14 @@
 # GeometryAwarePose6D
 
-**Enhancing Geometric Reliability in Two-Stage
-Zero-Shot 6D Object Pose Estimation**
+Official implementation of **Enhancing Geometric Reliability in Two-Stage Zero-Shot 6D Object Pose Estimation**.
 
-Coming soon.
+The source code, pretrained configuration files, and usage instructions are being organized and will be released upon publication.
 
-The code for **Enhancing Geometric Reliability in Two-Stage
-Zero-Shot 6D Object Pose Estimation** will be released soon.
+This repository will include:
 
-We are preparing the source code, documentation, and usage instructions for
-public release. Please stay tuned.
+* implementation of ADMR and GEFF;
+* configuration files for the reproduced SAM-6D baseline;
+* evaluation scripts for BOP-Classic datasets;
+* instructions for reproducing the reported results.
+
+Please stay tuned.
